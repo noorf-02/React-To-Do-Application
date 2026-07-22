@@ -3,6 +3,8 @@ const app = express();
 const dotenv = require('dotenv');
 dotenv.config();
 const port = process.env.PORT;
+const connectDB = require('./DB CONNECTION/dbConnection');
+connectDB();
 
 app.get('/', (req,res)=>{
     res.send("This is the homepage");
